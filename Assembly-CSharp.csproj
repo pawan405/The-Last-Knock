@@ -60,30 +60,61 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.0.40f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\Scripts\RevolvingDoor.cs" />
+    <Compile Include="Assets\Scripts\PhoneController.cs" />
     <Compile Include="Assets\vrbn_studios\2023_A\scripts\CameraFacingBillboard.cs" />
     <Compile Include="Assets\vrbn_studios\2023_A\scripts\DirtControllerInspector.cs" />
     <Compile Include="Assets\vrbn_studios\2023_A\scripts\LightController.cs" />
+    <Compile Include="Assets\Scripts\BuildingEntrance.cs" />
     <Compile Include="Assets\script\AdvancedPlayerController.cs" />
     <Compile Include="Assets\vrbn_studios\2023_A\scripts\InteriorControllerInspector.cs" />
+    <Compile Include="Assets\script\PushDoor.cs" />
+    <Compile Include="Assets\Scripts\ObjectiveUI.cs" />
     <Compile Include="Assets\script\FlashlightToggle.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\vrbn_studios\2023_A\scripts\EmissionController.cs" />
     <Compile Include="Assets\vrbn_studios\2023_A\scripts\DirtController.cs" />
+    <Compile Include="Assets\Scripts\DialogueUI.cs" />
+    <Compile Include="Assets\Scripts\BedroomManager.cs" />
     <Compile Include="Assets\vrbn_studios\2023_A\scripts\EmissionControllerInspector.cs" />
     <Compile Include="Assets\vrbn_studios\2023_A\scripts\InteriorController.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile-2-Pass.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader" />
     <None Include="Assets\asset\tree\Big Oak Tree FREE\Shaders\ALP Billboard Cross Wind.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc" />
     <None Include="Assets\vrbn_studios\2023_A\Scenes\Readme.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\SDFFunctions.hlsl" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader" />
+    <None Include="Assets\TextMesh Pro\Sprites\EmojiOne Attribution.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF.shader" />
     <None Include="Assets\vrbn_studios\2023_A\shader\customFunctionShader\customTangent.hlsl" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader" />
     <None Include="Assets\asset\tree\Big Oak Tree FREE\Shaders\ALP Surface Detail.shader" />
+    <None Include="Assets\TextMesh Pro\Resources\LineBreaking Leading Characters.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
     <None Include="Assets\asset\tree\Big Oak Tree FREE\Shaders\ALP Water Gestner Waves.shader" />
     <None Include="Assets\vrbn_studios\2023_A\shader\vrbnInteriorMappingURP.shader" />
     <None Include="Assets\vrbn_studios\2023_A\shader\customFunctionShader\MidPlaneVrbnTransformUVs.hlsl" />
+    <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
+    <None Include="Assets\Abandoned_Asylum\Read_me.txt" />
     <None Include="Assets\asset\tree\Big Oak Tree FREE\Shaders\ALP Surface Detail Wind.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader" />
     <None Include="Assets\vrbn_studios\2023_A\shader\customFunctionShader\raycastingTangent.hlsl" />
+    <None Include="Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt" />
     <None Include="Assets\vrbn_studios\2023_A\shader\customFunctionShader\VrbnTransformUVs.hlsl" />
     <None Include="Assets\asset\tree\Big Oak Tree FREE\Shaders\ALP Cutout Translucency Wind.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Sprite.shader" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

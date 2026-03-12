@@ -1,14 +1,13 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class FlashlightToggle : MonoBehaviour
 {
     public Light flashlight;
 
-    void Update()
+    private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.F))
-        {
+        if (Keyboard.current != null && Keyboard.current.fKey.wasPressedThisFrame)
             flashlight.enabled = !flashlight.enabled;
-        }
     }
 }

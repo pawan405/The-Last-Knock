@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\pawan kumar\\The Last Knock\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pawan kumar\\The Last Knock\\Assets\\script\\FlashlightToggle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\script\\FlashlightToggle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pawan kumar\\The Last Knock\\Library\\PackageCache\\com.unity.ugui@03407c6d8751\\Runtime\\TMP\\TMP_PackageResourceImporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui@03407c6d8751\\Runtime\\TMP\\TMP_PackageResourceImporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pawan kumar\\The Last Knock\\Assets\\script\\AdvancedPlayerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\script\\AdvancedPlayerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pawan kumar\\The Last Knock\\Assets\\script\\PushDoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\script\\PushDoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\pawan kumar\\The Last Knock\\Assets\\script\\FlashlightToggle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\script\\FlashlightToggle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,6 +31,31 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "TMP_PackageResourceImporter.cs",
+              "DocumentMoniker": "C:\\Users\\pawan kumar\\The Last Knock\\Library\\PackageCache\\com.unity.ugui@03407c6d8751\\Runtime\\TMP\\TMP_PackageResourceImporter.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui@03407c6d8751\\Runtime\\TMP\\TMP_PackageResourceImporter.cs",
+              "ToolTip": "C:\\Users\\pawan kumar\\The Last Knock\\Library\\PackageCache\\com.unity.ugui@03407c6d8751\\Runtime\\TMP\\TMP_PackageResourceImporter.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui@03407c6d8751\\Runtime\\TMP\\TMP_PackageResourceImporter.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAB0AAADZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T19:51:14.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PushDoor.cs",
+              "DocumentMoniker": "C:\\Users\\pawan kumar\\The Last Knock\\Assets\\script\\PushDoor.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\PushDoor.cs",
+              "ToolTip": "C:\\Users\\pawan kumar\\The Last Knock\\Assets\\script\\PushDoor.cs",
+              "RelativeToolTip": "Assets\\script\\PushDoor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T08:08:52.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "FlashlightToggle.cs",
               "DocumentMoniker": "C:\\Users\\pawan kumar\\The Last Knock\\Assets\\script\\FlashlightToggle.cs",
               "RelativeDocumentMoniker": "Assets\\script\\FlashlightToggle.cs",
@@ -30,8 +63,7 @@
               "RelativeToolTip": "Assets\\script\\FlashlightToggle.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-11T09:21:35.388Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-11T09:21:35.388Z"
             },
             {
               "$type": "Document",
@@ -41,7 +73,7 @@
               "RelativeDocumentMoniker": "Assets\\script\\AdvancedPlayerController.cs",
               "ToolTip": "C:\\Users\\pawan kumar\\The Last Knock\\Assets\\script\\AdvancedPlayerController.cs",
               "RelativeToolTip": "Assets\\script\\AdvancedPlayerController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-11T09:09:15.944Z",
               "EditorCaption": ""
